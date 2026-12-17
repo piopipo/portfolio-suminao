@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal portfolio of Eugene Piolo D. Suminao, a Bachelor of Science in Information Technology student at Northern Bukidnon State College.">
+    <meta name="theme-color" content="#dceaf1">
+    <title>Home | Eugene Piolo D. Suminao</title>
+
+    <!-- Font loading is kept external so the project remains simple to deploy. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+    <div class="page-progress" id="pageProgress" aria-hidden="true"></div>
+
+    <!-- Shared navigation: the active page is also identified for screen readers. -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="logo" aria-label="Eugene's portfolio home">EUG.</a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navMenu" aria-expanded="false">
+                <span class="menu-toggle-lines" aria-hidden="true"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+                <a href="home.html" class="nav-link active" aria-current="page">Home</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="mainContent">
+        <!-- HERO: short introduction and portrait composition. -->
+        <section class="hero" id="home" aria-labelledby="heroTitle">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="eyebrow hero-kicker"><span class="kicker-dot" aria-hidden="true"></span> WELCOME TO MY PORTFOLIO</p>
+                    <h1 id="heroTitle">Hello, I'm<br><span>Eugene Piolo.</span></h1>
+                    <h2>IT Student &amp; Creative Explorer</h2>
+                    <p class="hero-description">
+                        A curious mind exploring the intersection of technology,
+                        creativity, and meaningful experiences. I enjoy learning,
+                        creating, and discovering new perspectives along the way.
+                    </p>
+                    <div class="hero-buttons">
+                        <a class="btn btn-primary" href="portfolio.html">Explore My Work <span aria-hidden="true">↗</span></a>
+                        <a class="btn btn-outline" href="contact.html">Get in Touch <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="note-line" aria-hidden="true"></span>
+                        <span>Learning something new every day.</span>
+                    </div>
+                    <div class="hero-meta" aria-label="About me at a glance">
+                        <span><b>02</b> YEAR BSIT STUDENT</span>
+                        <span class="meta-divider" aria-hidden="true"></span>
+                        <span><b>01</b> CREATIVE MINDSET</span>
+                    </div>
+                </div>
+
+                <!-- Add your own portrait at images/profile.jpg. A visual fallback is shown until then. -->
+                <div class="portrait-composition" aria-label="Portrait of Eugene Piolo D. Suminao">
+                    <div class="portrait-number">01 / ABOUT ME</div>
+                    <div class="portrait-shape" aria-hidden="true"></div>
+                    <div class="portrait-backdrop">
+                        <div class="portrait-placeholder" aria-hidden="true">EP.</div>
+                        <img class="profile-image" src="images/profile.jpg" alt="Portrait of Eugene Piolo D. Suminao">
+                    </div>
+                    <div class="portrait-caption">
+                        <span class="caption-line" aria-hidden="true"></span>
+                        <div>
+                            <p class="caption-name">EUGENE PIOLO D. SUMINAO</p>
+                            <p class="caption-description">Creating my own perspective.</p>
+                        </div>
+                    </div>
+                    <span class="portrait-decoration" aria-hidden="true">✳</span>
+                </div>
+            </div>
+            <a class="hero-bottom" href="#about" aria-label="Scroll to the About section">
+                <span>SCROLL TO EXPLORE</span><span class="scroll-line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <!-- ABOUT: personal introduction and quick academic details. -->
+        <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+            <div class="section-container">
+                <div class="section-heading">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2 id="aboutTitle">More than just <span>technology.</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am Eugene Piolo D. Suminao, a second-year Bachelor
+                            of Science in Information Technology student at
+                            Northern Bukidnon State College.
+                        </p>
+                        <p>
+                            I am someone who enjoys exploring different forms of
+                            creativity, from technology and design to art,
+                            photography, literature, and film.
+                        </p>
+                        <p>
+                            I believe that learning is not limited to the classroom.
+                            Every experience gives me an opportunity to improve,
+                            discover new interests, and understand the world from
+                            a different perspective.
+                        </p>
+                        <p>
+                            As I continue my journey in IT, I hope to combine my
+                            technical knowledge with my creative side to build
+                            things that are both useful and meaningful.
+                        </p>
+                    </div>
+                    <div class="about-details">
+                        <article class="detail-card">
+                            <span class="detail-number" aria-hidden="true">01</span>
+                            <div><h3>Education</h3><p>BS Information Technology</p><small>Northern Bukidnon State College</small></div>
+                        </article>
+                        <article class="detail-card">
+                            <span class="detail-number" aria-hidden="true">02</span>
+                            <div><h3>Current Focus</h3><p>Programming &amp; Web Development</p><small>Building my technical foundation</small></div>
+                        </article>
+                        <article class="detail-card">
+                            <span class="detail-number" aria-hidden="true">03</span>
+                            <div><h3>Creative Side</h3><p>Art, Photography &amp; Design</p><small>Finding inspiration in everyday things</small></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION: the school and course currently provided in the portfolio details. -->
+        <section class="section education-section" id="education" aria-labelledby="educationTitle">
+            <div class="section-container">
+                <div class="section-heading">
+                    <p class="eyebrow">ACADEMIC JOURNEY</p>
+                    <h2 id="educationTitle">Educational <span>Background.</span></h2>
+                    <p>My continuing academic journey in Information Technology.</p>
+                </div>
+                <div class="achievement-list">
+                    <article class="achievement-item education-item">
+                        <span class="achievement-year">CURRENT</span>
+                        <div>
+                            <span class="achievement-label">COLLEGE</span>
+                            <h3>Bachelor of Science in Information Technology</h3>
+                            <p>Northern Bukidnon State College</p>
+                        </div>
+                        <span class="achievement-number" aria-hidden="true">01</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS: descriptions intentionally avoid claiming proficiency percentages. -->
+        <section class="section skills-section" id="skills" aria-labelledby="skillsTitle">
+            <div class="section-container">
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I BRING</p>
+                    <h2 id="skillsTitle">Skills &amp; <span>Interests.</span></h2>
+                    <p>Skills I am developing through academic activities, personal projects, and continuous learning.</p>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card"><span class="skill-icon" aria-hidden="true">01</span><h3>HTML &amp; CSS</h3><p>Creating structured and visually engaging websites.</p></article>
+                    <article class="skill-card"><span class="skill-icon" aria-hidden="true">02</span><h3>JavaScript</h3><p>Learning interactive web development and functionality.</p></article>
+                    <article class="skill-card"><span class="skill-icon" aria-hidden="true">03</span><h3>Java Programming</h3><p>Understanding object-oriented programming and logic.</p></article>
+                    <article class="skill-card"><span class="skill-icon" aria-hidden="true">04</span><h3>Creative Design</h3><p>Exploring layouts, visual concepts, and creative expression.</p></article>
+                    <article class="skill-card"><span class="skill-icon" aria-hidden="true">05</span><h3>Communication</h3><p>Developing confidence in writing, presenting, and collaboration.</p></article>
+                    <article class="skill-card"><span class="skill-icon" aria-hidden="true">06</span><h3>Problem Solving</h3><p>Learning to approach challenges through logical thinking.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS: academic, creative, leadership, and campus experiences. -->
+        <section class="section achievements-section" id="achievements" aria-labelledby="achievementsTitle">
+            <div class="section-container">
+                <div class="section-heading">
+                    <p class="eyebrow">MILESTONES &amp; RECOGNITION</p>
+                    <h2 id="achievementsTitle">Achievements &amp; <span>Experiences.</span></h2>
+                    <p>Experiences that have challenged me, helped me grow, and allowed me to explore my capabilities.</p>
+                </div>
+                <div class="achievement-list">
+                    <article class="achievement-item featured-achievement">
+                        <span class="achievement-year">2026</span>
+                        <div>
+                            <span class="achievement-label">PAGEANT</span>
+                            <h3>Mr. ICS 2026</h3>
+                            <p>A memorable milestone in my journey of confidence, personal growth, and self-expression.</p>
+                            <div class="recognition-tags" aria-label="Additional recognitions">
+                                <span>Best in Advocacy</span><span>Best in Formal Wear</span>
+                                <span>Best in Production Number</span><span>People's Choice</span>
+                            </div>
+                        </div>
+                        <span class="achievement-number" aria-hidden="true">01</span>
+                    </article>
+                    <article class="achievement-item">
+                        <span class="achievement-year">SHS</span>
+                        <div><span class="achievement-label">CREATIVITY</span><h3>Best in Arts</h3><p>Recognized for artistic ability during Senior High School graduation.</p></div>
+                        <span class="achievement-number" aria-hidden="true">02</span>
+                    </article>
+                    <article class="achievement-item">
+                        <span class="achievement-year">DSPC</span>
+                        <div><span class="achievement-label">JOURNALISM</span><h3>Second Place in Journalism</h3><p>Awarded second place in the Division Schools Press Conference.</p></div>
+                        <span class="achievement-number" aria-hidden="true">03</span>
+                    </article>
+                    <article class="achievement-item">
+                        <span class="achievement-year">SHS</span>
+                        <div><span class="achievement-label">LEADERSHIP &amp; WRITING</span><h3>Editor-in-Chief</h3><p>Served as Editor-in-Chief, gaining experience in writing, editing, and publication leadership.</p></div>
+                        <span class="achievement-number" aria-hidden="true">04</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERESTS: personal interests outside coursework. -->
+        <section class="section interests-section" id="interests" aria-labelledby="interestsTitle">
+            <div class="section-container">
+                <div class="section-heading">
+                    <p class="eyebrow">BEYOND THE SCREEN</p>
+                    <h2 id="interestsTitle">Things that inspire <span>me.</span></h2>
+                    <p>The little things that shape my creativity and influence how I see the world.</p>
+                </div>
+                <div class="interests-grid">
+                    <article class="interest-card"><span class="interest-symbol" aria-hidden="true">✳</span><h3>Art &amp; Painting</h3><p>Expressing ideas through colors, forms, and imagination.</p></article>
+                    <article class="interest-card"><span class="interest-symbol" aria-hidden="true">◌</span><h3>The Sea</h3><p>Finding inspiration in the ocean, its calmness, and vastness.</p></article>
+                    <article class="interest-card"><span class="interest-symbol" aria-hidden="true">⌁</span><h3>Photography</h3><p>Capturing moments and perspectives worth remembering.</p></article>
+                    <article class="interest-card"><span class="interest-symbol" aria-hidden="true">✧</span><h3>Literature &amp; Film</h3><p>Exploring stories, symbolism, and different perspectives.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CALL TO ACTION gives the Home page a clear next step. -->
+        <section class="closing-section" aria-labelledby="closingTitle">
+            <div class="closing-inner">
+                <p class="eyebrow">THANK YOU FOR STOPPING BY</p>
+                <h2 id="closingTitle">A little about me.<br><span>A lot more to discover.</span></h2>
+                <p>Take a look at the projects I have worked on, or get in touch.</p>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="portfolio.html">View Portfolio <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-outline" href="contact.html">Contact Me <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <a href="home.html" class="footer-logo">EUG.</a>
+            <p>Designed and developed by Eugene Piolo D. Suminao.</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="home.html">Home</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a>
+            </nav>
+            <span>© <span id="year"></span> All rights reserved.</span>
+        </div>
+    </footer>
+    <button class="page-top" id="pageTop" type="button" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button>
+</body>
+</html>

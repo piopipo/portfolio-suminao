@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Eugene Piolo D. Suminao and explore an interactive Leaflet map of public community landmarks.">
+    <meta name="theme-color" content="#dceaf1">
+    <title>Contact | Eugene Piolo D. Suminao</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Leaflet is loaded from its official CDN; map.js runs after the library. -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+    <script src="js/map.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+    <div class="page-progress" id="pageProgress" aria-hidden="true"></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="logo" aria-label="Eugene's portfolio home">EUG.</a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navMenu" aria-expanded="false">
+                <span class="menu-toggle-lines" aria-hidden="true"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link active" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="mainContent">
+        <section class="page-intro contact-intro" aria-labelledby="pageTitle">
+            <div class="section-container page-intro-content">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h1 id="pageTitle">Every connection starts with a <span>hello.</span></h1>
+                <p>Reach out through email, or explore the public landmarks shown on the interactive map.</p>
+                <div class="intro-meta"><span class="intro-meta-dot" aria-hidden="true"></span> OPEN TO LEARNING &amp; COLLABORATION</div>
+            </div>
+        </section>
+
+        <section class="section contact-section-page" aria-labelledby="contactTitle">
+            <div class="section-container">
+                <div class="contact-panel">
+                    <div class="contact-panel-copy">
+                        <p class="eyebrow">CONTACT INFORMATION</p>
+                        <h2 id="contactTitle">Get in touch.</h2>
+                        <p>For academic, collaborative, or project-related inquiries, feel free to send me an email.</p>
+                    </div>
+                    <div class="contact-actions">
+                        <a class="contact-email" href="mailto:eugenepiolos@gmail.com">eugenepiolos@gmail.com <span aria-hidden="true">↗</span></a>
+                        <button class="copy-email-btn" id="copyEmail" type="button" data-email="eugenepiolos@gmail.com">
+                            <span aria-hidden="true">▢</span> Copy email
+                        </button>
+                        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+                    </div>
+                </div>
+                <p class="privacy-note"><span aria-hidden="true">ⓘ</span> The map highlights public places around Manolo Fortich.</p>
+            </div>
+        </section>
+
+        <!--
+            LOCATION EXPLORER
+            Desktop: map and location list remain side by side; the map stays sticky
+            while the user scrolls the location list. Mobile: the map moves above the
+            list, and selecting a list item brings the map into view automatically.
+        -->
+        <section class="section map-section" aria-labelledby="mapTitle">
+            <div class="section-container">
+                <div class="section-heading map-explorer-heading">
+                    <p class="eyebrow">LEAFLET INTERACTIVE MAP · 10 LOCATIONS</p>
+                    <h2 id="mapTitle">Explore <span>the community.</span></h2>
+                    <p class="map-intro">Select a place to focus its marker. On larger screens, the map stays visible beside the location index; on mobile, it automatically comes into view after selection.</p>
+                </div>
+
+                <div class="map-explorer">
+                    <div class="map-column">
+                        <div class="map-frame">
+                            <div class="map-topbar">
+                                <span class="map-live-indicator"><span aria-hidden="true"></span> INTERACTIVE MAP</span>
+                                <button class="map-reset-btn" id="mapReset" type="button" disabled>Show all pins <span aria-hidden="true">↗</span></button>
+                            </div>
+                            <div id="map" class="leaflet-map" role="region" aria-label="Interactive map with ten location markers">
+                                <p class="map-loading">Loading the map…</p>
+                            </div>
+                            <div class="map-selection" id="mapSelection" aria-live="polite" aria-atomic="true">
+                                <span class="map-selection-index" id="mapSelectionIndex">10</span>
+                                <div><strong id="mapSelectionName">10 locations mapped</strong><small id="mapSelectionType">Select a location from the index</small></div>
+                            </div>
+                        </div>
+                        <p class="map-note">Map data © OpenStreetMap contributors.</p>
+                    </div>
+
+                    <aside class="location-column" aria-label="Location index">
+                        <div class="location-column-heading">
+                            <div><span class="location-heading-kicker">EXPLORE BY PLACE</span><strong>Location index</strong></div>
+                            <span class="location-count">01 — 10</span>
+                        </div>
+                        <div class="location-list" id="locationList" aria-label="Choose a location">
+                            <p class="location-loading">Preparing location list…</p>
+                        </div>
+                        <div class="location-column-footer"><span>SELECT A LOCATION</span><span aria-hidden="true">CLICK TO FOCUS ↗</span></div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <a href="home.html" class="footer-logo">EUG.</a>
+            <p>Designed and developed by Eugene Piolo D. Suminao.</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="home.html">Home</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a>
+            </nav>
+            <span>© <span id="year"></span> All rights reserved.</span>
+        </div>
+    </footer>
+    <button class="page-top" id="pageTop" type="button" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button>
+</body>
+</html>
